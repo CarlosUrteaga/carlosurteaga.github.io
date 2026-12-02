@@ -1,7 +1,8 @@
 {{- $page := . -}}
-{{- if or .Params.pdf .Params.doi .Params.repository .Params.benchmark .Params.packageURL .Params.bibtex }}
+{{- if or .Params.pdf .Params.publisherURL .Params.doi .Params.repository .Params.benchmark .Params.packageURL .Params.bibtex }}
 <div class="work-resources" aria-label="Resources for {{ .Title }}">
   {{- with .Params.pdf }}<a href="{{ . | relURL }}">[PDF]</a>{{ end }}
+  {{- with .Params.publisherURL }}<a href="{{ . }}">[IEEE Xplore]</a>{{ end }}
   {{- with .Params.doi }}<a href="{{ . }}">[DOI]</a>{{ end }}
   {{- with .Params.repository }}<a href="{{ . }}">[GitHub]</a>{{ end }}
   {{- with .Params.benchmark }}<a href="{{ . }}">[Benchmark]</a>{{ end }}

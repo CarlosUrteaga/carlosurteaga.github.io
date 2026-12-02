@@ -5,14 +5,15 @@ url: /agent-contracts-and-governors/
 author: ["J. Carlos Urteaga-Reyesvera"]
 description: "Executable contracts and a runtime governor for controlling tool use, side effects, and audit evidence in LLM agents."
 summary: "Executable contracts and a runtime governor for controlling tool use, side effects, and audit evidence in LLM agents."
-status: under_review
+status: published
+venue: "CLEI 2026"
 homeOrder: 1
 bibtex: "/citations/agent-contracts-and-governors.bib"
+doi: "https://doi.org/10.1109/CLEI71791.2026.11809295"
+publisherURL: "https://ieeexplore.ieee.org/document/11809295"
 repository: "https://github.com/CarlosUrteaga/vogtcon"
 benchmark: "https://github.com/CarlosUrteaga/agent-contracts-benchmark"
 ---
-
-This research manuscript is currently under review.
 
 ## Overview
 
@@ -25,3 +26,7 @@ The research examines how these modes balance prevention, recovery, and useful t
 - **[vogtcon (GitHub)](https://github.com/CarlosUrteaga/vogtcon)**: The Python library implementing Agent Contracts, the Agent Governor, and runtime intervention policies.
 - **[Agent Contracts Benchmark](/projects/agent-contracts/)** ([GitHub](https://github.com/CarlosUrteaga/agent-contracts-benchmark)): The reproducible evaluation harness testing contract enforcement across 21 nominal and adversarial scenarios.
 - **[Agent Cards](/agent-cards/)**: Documentation standard for operational AI agents.
+
+## Citation
+
+J. C. Urteaga-Reyesvera, “Agent Contracts and Governors: A Runtime Governance Framework for Tool-Using LLM Agents,” in *2026 LII Latin American Computer Conference (CLEI)*, 2026, pp. 1–10, doi: 10.1109/CLEI71791.2026.11809295.

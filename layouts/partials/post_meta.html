@@ -1,4 +1,4 @@
-{{- $scratch := newScratch }}
+{{- $meta := slice }}
 
 {{- $theDate := .Date }}
 {{- if or (not $theDate) $theDate.IsZero }}
@@ -6,26 +6,26 @@
 {{- end }}
 
 {{- if not $theDate.IsZero -}}
-  {{- $scratch.Add "meta" (slice (printf "<span title='%s'>%s</span>" ($theDate) ($theDate | time.Format (default "January 2, 2006" site.Params.DateFormat)))) }}
+  {{- $meta = $meta | append (printf "<span title='%s'>%s</span>" ($theDate) ($theDate | time.Format (default "January 2, 2006" site.Params.DateFormat))) }}
 {{- end }}
 
 {{- if not (.Param "hideAuthor") -}}
 {{- with (partial "author.html" .) }}
-{{- $scratch.Add "meta" (slice .) }}
+  {{- $meta = $meta | append (printf "%s" .) }}
 {{- end }}
 {{- end }}
 
 {{- if eq .Section "papers" }}
 {{- with .Params.venue }}
-  {{- $scratch.Add "meta" (slice (. | htmlEscape)) }}
+  {{- $meta = $meta | append (. | htmlEscape) }}
 {{- end }}
 {{- if eq .Params.status "under_review" }}
-  {{- $scratch.Add "meta" (slice "Manuscript · Under review") }}
+  {{- $meta = $meta | append "Manuscript · Under review" }}
 {{- else if eq .Params.status "published" }}
-  {{- $scratch.Add "meta" (slice "Published") }}
+  {{- $meta = $meta | append "Published" }}
 {{- end }}
 {{- end }}
 
-{{- with ($scratch.Get "meta") }}
+{{- with $meta }}
 {{- delimit . "&nbsp;&middot;&nbsp;" | safeHTML -}}
 {{- end -}}
