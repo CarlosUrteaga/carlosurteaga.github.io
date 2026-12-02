@@ -4,7 +4,7 @@ date: 2026-11-08
 url: /agentic-illusion/
 author: ["J. Carlos Urteaga-Reyesvera"]
 description: "A framework for understanding why functional progress can outpace operational readiness in AI-assisted development."
-summary: "A framework for understanding why functional progress can outpace operational readiness in AI-assisted development."
+summary: "Best Paper in the Software System track at CLEI 2026. A framework for understanding why functional progress can outpace operational readiness in AI-assisted development."
 status: published
 venue: "CLEI 2026"
 homeOrder: 3
@@ -12,6 +12,8 @@ bibtex: "/citations/agentic-illusion.bib"
 doi: "https://doi.org/10.1109/CLEI71791.2026.11808755"
 publisherURL: "https://ieeexplore.ieee.org/document/11808755"
 ---
+
+**Best Paper in the Software System track at CLEI 2026.** [October 2026 CLEI bulletin, p. 6](https://clei.org/site/wp-content/uploads/2026/10/Boletin_2_2026.pdf#page=6).
 
 ## Overview
 
