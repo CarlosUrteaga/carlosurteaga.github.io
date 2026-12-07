@@ -31,7 +31,9 @@ params: # optional Windows tile color
     images: ["cover.png"]
     DateFormat: "January 2006"
     defaultTheme: auto
-    hideFooter: true
+    hideFooter: false
+    footer:
+        legalName: Jorge Carlos Urteaga Reyesvera
     disableThemeToggle: false
     ShowShareButtons: false
     ShowReadingTime: false
